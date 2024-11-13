@@ -33,6 +33,10 @@ while building applications.
 - When building a cross-platform mobile app that will be delivered via an app
   store, use React Native.
 
+### API
+
+- Use a schema to describe the shape of the inputs and outputs of an API endpoint.
+
 ### Web
 
 - Use Ruby on Rails for new applications.
